@@ -1,0 +1,18 @@
+[
+    {
+        "transaction_id": "T101",
+        "transaction_name": "Salary",
+        "transaction_type": "Income",
+        "category": "Salary",
+        "amount": 25000.0,
+        "transaction_date": "28-12-2026"
+    },
+    {
+        "transaction_id": "T102",
+        "transaction_name": "Shopping",
+        "transaction_type": "Expense",
+        "category": "Personal",
+        "amount": 3500.0,
+        "transaction_date": "28-12-2026"
+    }
+]

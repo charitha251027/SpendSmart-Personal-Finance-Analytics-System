@@ -1,0 +1,3 @@
+transaction_id,transaction_name,transaction_type,category,amount,transaction_date
+T101,Salary,Income,Salary,25000.0,28-12-2026
+T102,Shopping,Expense,Personal,3500.0,28-12-2026

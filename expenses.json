@@ -1,0 +1,44 @@
+[
+    {
+        "expense_id": "1",
+        "expense_name": "lunch",
+        "category": "food",
+        "amount": 150.0,
+        "expense_date": "31-12-2026"
+    },
+    {
+        "expense_id": "2",
+        "expense_name": "Movie Ticket",
+        "category": "Entertainment",
+        "amount": 200.0,
+        "expense_date": "30-12-2026"
+    },
+    {
+        "expense_id": "3",
+        "expense_name": "clothes",
+        "category": "shopping",
+        "amount": 850.0,
+        "expense_date": "29-12-2026"
+    },
+    {
+        "expense_id": "4",
+        "expense_name": "Bus ticket",
+        "category": "Transport",
+        "amount": 60.0,
+        "expense_date": "28-12-2026"
+    },
+    {
+        "expense_id": "5",
+        "expense_name": "Electricity bill",
+        "category": "bills",
+        "amount": 1200.0,
+        "expense_date": "31-12-2026"
+    },
+    {
+        "expense_id": "6",
+        "expense_name": "Medicines",
+        "category": "Health",
+        "amount": 250.0,
+        "expense_date": "31-12-2026"
+    }
+]
